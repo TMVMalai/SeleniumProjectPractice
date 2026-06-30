@@ -16,7 +16,7 @@ public class ListnerImplementation implements ITestListener, ISuiteListener {
 
     @Override
     public void onStart(ISuite isuite){
-        reports = new ExtentReports("./reports/"+isuite.getName()+ new UtilityClass().getDateTime()+".html");
+        reports = new ExtentReports("./reports/ExtentReport.html");
         System.out.println(isuite.getName()+ "has started its execution");
     }
 
